@@ -1,0 +1,39 @@
+# Core
+numpy>=1.24.0
+opencv-python>=4.8.0
+ffmpeg-python>=0.2.0
+
+# PyTorch - choose ONE of the following depending on your OS and GPU:
+#
+# Linux AMD GPU (ROCm):
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/rocm5.7
+#
+# Windows AMD GPU (DirectML):
+#   pip install torch torchvision torchaudio
+#   pip install torch-directml
+#
+# NVIDIA GPU (CUDA 11.8):
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# CPU fallback (all platforms):
+#   pip install torch torchvision torchaudio
+#
+# Note: torch is NOT listed here to avoid installing the wrong build for your system.
+# Pick the command above that matches your hardware and run it before pip install -r requirements.txt.
+
+# Voice Activity Detection (Silero VAD — downloaded from torch.hub on first run)
+silero-vad>=4.0.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+rich>=13.0.0           # Pretty terminal output
+matplotlib>=3.7.0      # Timeline visualization
+scipy>=1.11.0
+pandas>=2.0.0          # Used in GUI / reporting
+
+# Optional: OCR (only needed if USE_OCR=True in config.py)
+# easyocr>=1.7.0
